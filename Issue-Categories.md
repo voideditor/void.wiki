@@ -1,0 +1,219 @@
+## 🔗 LLM Integration & Provider Support
+- [#332](https://github.com/voideditor/void/issues/332) – [Feature] Use OpenAI-Compatible API for Completion
+- [#333](https://github.com/voideditor/void/issues/333) – [Feature] Agent Context
+- [#446](https://github.com/voideditor/void/issues/446) – Keep our Models List updated!
+- [#480](https://github.com/voideditor/void/issues/480) – [Feature] Support API Keys for LiteLLM
+- [#495](https://github.com/voideditor/void/issues/495) – openrouter google/gemini-2.5-pro-preview compatability
+- [#497](https://github.com/voideditor/void/issues/497) – [Feature]: Add support for local llama.cpp
+- [#498](https://github.com/voideditor/void/issues/498) – [Feature] Add image upload feature
+- [#508](https://github.com/voideditor/void/issues/508) – [Feature] AWS Bedrock Support
+- [#509](https://github.com/voideditor/void/issues/509) – [Feature] Think tokens on vLLM - DeepSeek
+- [#510](https://github.com/voideditor/void/issues/510) – Add ability to specify additional JSON body in OpenAI-Compatible
+- [#522](https://github.com/voideditor/void/issues/522) – [Feature] GitHub Copilot as provider
+- [#544](https://github.com/voideditor/void/issues/544) – autocomplete request error? my model deployed vllm.
+- [#547](https://github.com/voideditor/void/issues/547) – [Feature] Request: Add API key configuration to local provider
+- [#549](https://github.com/voideditor/void/issues/549) – [Feature] Allow user to choose from all OpenAI models
+- [#591](https://github.com/voideditor/void/issues/591) – [Feature] BaseURLs like Deepseek should be customizable
+- [#596](https://github.com/voideditor/void/issues/596) – [Bug] using Vertex AI with Claude fails
+- [#599](https://github.com/voideditor/void/issues/599) – [Feature] Define interface for ModelProvider to ease contributing new providers
+- [#605](https://github.com/voideditor/void/issues/605) – [Feature] Support Multiple `OpenAI-Compatible` Providers
+- [#609](https://github.com/voideditor/void/issues/609) – [Feature] Add option to add opened files  in editor in chat mode as context
+- [#612](https://github.com/voideditor/void/issues/612) – [Feature]: add the ability for the local vLLM provider to select a provider
+- [#619](https://github.com/voideditor/void/issues/619) – [Feature] How to use proxy to route the model?
+- [#641](https://github.com/voideditor/void/issues/641) – [bug] Issue in azure openAI
+- [#672](https://github.com/voideditor/void/issues/672) – [Feature] Please add Azure OpenAI compatible endpoint support
+- [#699](https://github.com/voideditor/void/issues/699) – gemini request:400 bad request
+- [#700](https://github.com/voideditor/void/issues/700) – `[Bug]`: OpenAI-Compatible Error
+- [#706](https://github.com/voideditor/void/issues/706) – Can you add cursor-like ALT+UP for viewing history records, along with custom API KEY and request URL options? Currently there's only OPENAI compatible available.
+- [#707](https://github.com/voideditor/void/issues/707) – How to add model name with openai compatible api and base url?
+- [#733](https://github.com/voideditor/void/issues/733) – [Feature] AMD Lemonade Server Ryzen AI support and support for Local/Remote Model and addons repo management
+- [#736](https://github.com/voideditor/void/issues/736) – UNABLE_TO_VERIFY_LEAF_SIGNATURE Error with OpenAI API
+- [#743](https://github.com/voideditor/void/issues/743) – Open AI Compatiable
+- [#756](https://github.com/voideditor/void/issues/756) – [Feature] Add MiniMax M1
+- [#759](https://github.com/voideditor/void/issues/759) – [Feature]Apple Foundation Models - MacOS 26.
+- [#792](https://github.com/voideditor/void/issues/792) – Gemini Cli support as provider like cline
+- [#793](https://github.com/voideditor/void/issues/793) – [Bug]When adding the DeepSeek API ...
+- [#812](https://github.com/voideditor/void/issues/812) – [Bug] Most stock Gemini models don't work
+- [#813](https://github.com/voideditor/void/issues/813) – [Feature] Gemini CLI in agent mode?
+- [#814](https://github.com/voideditor/void/issues/814) – [Feature] add image uploads
+- [#821](https://github.com/voideditor/void/issues/821) – Model connection increases URL links.
+- [#822](https://github.com/voideditor/void/issues/822) – [Feature] Integrate free Codestral Mistral API for autocompletion
+- [#823](https://github.com/voideditor/void/issues/823) – `[Feature]` Bedrock API Keys without Gateway in between
+- [#836](https://github.com/voideditor/void/issues/836) – [feature] add gemini 2.5 pro compatiblity
+- [#845](https://github.com/voideditor/void/issues/845) – [Feature] Support Multiple OpenAI-Compatible Providers
+- [#851](https://github.com/voideditor/void/issues/851) – Feature Add kimi 2k model to add api key
+- [#874](https://github.com/voideditor/void/issues/874) – [Bug] Gemini API integration fails with Invalid function name error when .voidrules is empty
+- [#876](https://github.com/voideditor/void/issues/876) – [Feature] please add nano gpt provider support Its something I use
+- [#885](https://github.com/voideditor/void/issues/885) – [Feature]Mistral : implement thinking tag
+- [#887](https://github.com/voideditor/void/issues/887) – [Feature] OpenRouter Provider Routing Configuration
+- [#902](https://github.com/voideditor/void/issues/902) – [Bug] one api gemini
+- [#904](https://github.com/voideditor/void/issues/904) – Feature: Allow changing Anthropic Base URL
+
+## 🖥 App Build & Platform Compatibility
+- [#673](https://github.com/voideditor/void/issues/673) – [App]Can you add support for VScode LM API? That is, support for github copilot, refer to cline and roo cline
+- [#788](https://github.com/voideditor/void/issues/788) – [App] replace code-oss icon to voideditor icon
+- [#817](https://github.com/voideditor/void/issues/817) – App loading blank screen - won't open folder or files
+- [#832](https://github.com/voideditor/void/issues/832) – `[App]` Intellisense problem when using void.
+- [#837](https://github.com/voideditor/void/issues/837) – [App] Build fails with minimatch type definition errors on macOS
+- [#842](https://github.com/voideditor/void/issues/842) – [Bug] Couldn't install vscode server on remote server, install script returned non-zero exit status)
+- [#847](https://github.com/voideditor/void/issues/847) – [App] GLIBC 2.29 not found
+- [#850](https://github.com/voideditor/void/issues/850) – Build failing during 'mangler' step with 'Overlapping edit' error on Windows
+- [#882](https://github.com/voideditor/void/issues/882) – [App] Arch build error
+- [#894](https://github.com/voideditor/void/issues/894) – Why is the AI conversation feature incomplete after Void is compiled and built into a Windows installation package?
+
+## 🎯 Prompt, Token, and Cost Management
+- [#244](https://github.com/voideditor/void/issues/244) – [Feature] Allow multiple OpenAI-Compatible provider entries
+- [#297](https://github.com/voideditor/void/issues/297) – [Feature] Multiple instances of OpenAI models
+- [#873](https://github.com/voideditor/void/issues/873) – [Feature] Give us an API hook for MCP servers to switch the session's AI model
+- [#877](https://github.com/voideditor/void/issues/877) – [Feature] Parallel Tool Calling + Web Search Tool + Regex Search Improvements + Image Attachment + OpenAI's Thinking Process + Tool Call Pending Animation
+
+## 🧩 Editor UX & Interaction Design
+- [#235](https://github.com/voideditor/void/issues/235) – Disambiguate selected files
+- [#236](https://github.com/voideditor/void/issues/236) – [Feature] Add "copy prompt" buttons everywhere
+- [#433](https://github.com/voideditor/void/issues/433) – Image needed
+- [#437](https://github.com/voideditor/void/issues/437) – [Feature] Add Terminal command's output directly to chat
+- [#479](https://github.com/voideditor/void/issues/479) – Please add a drag and drop from Explorer to Chat.
+- [#533](https://github.com/voideditor/void/issues/533) – Add drag and drop file/folder into Sidebar
+- [#592](https://github.com/voideditor/void/issues/592) – [Feature] Refactor Settings panel to a tabbed layout (match onboarding)
+- [#600](https://github.com/voideditor/void/issues/600) – [Feature] Option to Dock AI Chat Panel at the Bottom (Terminal-Style Layout)
+- [#826](https://github.com/voideditor/void/issues/826) – Unable to upload images
+- [#846](https://github.com/voideditor/void/issues/846) – Theme and icon fixes specific to void
+- [#869](https://github.com/voideditor/void/issues/869) – Integrate exclalidraw into void/bowser/react
+- [#891](https://github.com/voideditor/void/issues/891) – [Bug] AI Chat Panel ByteString Error (character value 8226)
+
+## 🤖 Agent & Automation Features
+- [#367](https://github.com/voideditor/void/issues/367) – Fresh install - simple main.py hello world fails with 400
+- [#369](https://github.com/voideditor/void/issues/369) – Azure support
+- [#372](https://github.com/voideditor/void/issues/372) – Error Void: Response from model was empty.
+- [#405](https://github.com/voideditor/void/issues/405) – [Feature] Prompt Caching
+- [#410](https://github.com/voideditor/void/issues/410) – "failed to download error" when I run "void ." from within WSL under Windows 11
+- [#426](https://github.com/voideditor/void/issues/426) – error 429: Status code (no body)
+- [#431](https://github.com/voideditor/void/issues/431) – [Bug] Thinking tags don't get formatted correctly
+- [#438](https://github.com/voideditor/void/issues/438) – [Bug] reasoning content doesn't handle right
+- [#442](https://github.com/voideditor/void/issues/442) – Better autocomplete - autotab rather than fill in the middle
+- [#454](https://github.com/voideditor/void/issues/454) – [App] how to set custom model context length
+- [#458](https://github.com/voideditor/void/issues/458) – [App] reasoning content doesn't display
+- [#460](https://github.com/voideditor/void/issues/460) – [Feature] : Import VScode settings and apps from a custom path
+- [#462](https://github.com/voideditor/void/issues/462) – [Feature] Custom Settings Sync
+- [#473](https://github.com/voideditor/void/issues/473) – [Feature] Import other setting profiles from VS Code
+- [#477](https://github.com/voideditor/void/issues/477) – [Bug] Chat often doesn't finish its messages
+- [#481](https://github.com/voideditor/void/issues/481) – Optimize
+- [#483](https://github.com/voideditor/void/issues/483) – Nicely Show Diffs (not <<<<<< ORIGINAL, etc)
+- [#484](https://github.com/voideditor/void/issues/484) – Do not allow XML tool calls in <think> tags
+- [#535](https://github.com/voideditor/void/issues/535) – [Feature] Auto-generate the commit message for git commit with one-click
+- [#541](https://github.com/voideditor/void/issues/541) – [Feature] Request: Codebase Indexing and Custom Docs Integration
+- [#561](https://github.com/voideditor/void/issues/561) – Error: exception TypeError: fetch failed sending request
+- [#563](https://github.com/voideditor/void/issues/563) – CERT issue
+- [#565](https://github.com/voideditor/void/issues/565) – [Bug] Compatibility Issue with OpenAI-Compatible Endpoint for Gemini Models
+- [#567](https://github.com/voideditor/void/issues/567) – Missing reasoning_effort parameter & incorrect prompt role for o-series models in OpenAI-Compatible
+- [#585](https://github.com/voideditor/void/issues/585) – [Feature] Optimize the use of ".voidrules" file effects, not directly spliced before chat context
+- [#586](https://github.com/voideditor/void/issues/586) – [Bug] "Add to Chat": Discrepancy between displayed line reference and actual code processed by AI
+- [#610](https://github.com/voideditor/void/issues/610) – [Feature]: add counters for tokens send/recived/total/grand total
+- [#611](https://github.com/voideditor/void/issues/611) – [Bug]: agent keeps failing when trying to edit files, it says it cannot find the search anchor screen for the replacement
+- [#629](https://github.com/voideditor/void/issues/629) – [Feature] user defined auto approve commands
+- [#643](https://github.com/voideditor/void/issues/643) – [Feature] Enhanced AI Rules System with Directory-Based Organization
+- [#651](https://github.com/voideditor/void/issues/651) – Error: Invalid LLM output format: Provided uri must be a string, but it's a(n) undefined. Full value: undefined.
+- [#656](https://github.com/voideditor/void/issues/656) – local ai cannot edit
+- [#657](https://github.com/voideditor/void/issues/657) – [Bug] Agents cannot access WSL Remote directories
+- [#658](https://github.com/voideditor/void/issues/658) – [Feature] - Please add image attachment support in chat, agent and gather mode
+- [#676](https://github.com/voideditor/void/issues/676) – `[Bug]` Error: 405 405 method not allowed
+- [#679](https://github.com/voideditor/void/issues/679) – error while llm generates code
+- [#681](https://github.com/voideditor/void/issues/681) – How to enable autoComplete(TAB) ? I also have some other questions.
+- [#721](https://github.com/voideditor/void/issues/721) – [Bug] Unable to use the chat / Agent window with Gemini LLMs
+- [#722](https://github.com/voideditor/void/issues/722) – Feature: Advanced Task Manager Structure, Plan, and Automate Workflows
+- [#723](https://github.com/voideditor/void/issues/723) – functions of the copilot agent
+- [#728](https://github.com/voideditor/void/issues/728) – [Bug] run_command easily get timeout
+- [#750](https://github.com/voideditor/void/issues/750) – [Bug] Agent read_file tool returns truncated
+- [#752](https://github.com/voideditor/void/issues/752) – Bug Report: Local LLM Unable to Access File System via MCP in Void Editor
+- [#757](https://github.com/voideditor/void/issues/757) – Bug- Duration calculation in LLM metrics
+- [#770](https://github.com/voideditor/void/issues/770) – [BUG] MCP tool names get random prefixes causing "Invalid Parameters" errors
+- [#782](https://github.com/voideditor/void/issues/782) – [Bug]with OpenAl-Compatible ， there are extra characters in the Edit Inline function
+- [#816](https://github.com/voideditor/void/issues/816) – [Feature]
+- [#820](https://github.com/voideditor/void/issues/820) – [Feature] System Prompting Needs tuning
+- [#843](https://github.com/voideditor/void/issues/843) – [Feature] Add an option for Reasoning to stay collapsed
+- [#861](https://github.com/voideditor/void/issues/861) – [Feature] Better prompt
+- [#868](https://github.com/voideditor/void/issues/868) – SSE based MCP server python ?
+- [#870](https://github.com/voideditor/void/issues/870) – [feature] Claude Code Subscription integration for Void
+- [#871](https://github.com/voideditor/void/issues/871) – [Feature} please allow models to search/scrape internet for purposes
+- [#872](https://github.com/voideditor/void/issues/872) – Void agent disabled (error when opening Void agent settings and no onboarding launched) when running IDE with "void-server" (reh-web)
+
+## ⚙️ System Config & Environment Setup
+- [#200](https://github.com/voideditor/void/issues/200) – [App] Add customizable extension marketplace link
+- [#226](https://github.com/voideditor/void/issues/226) – Build AppImage for Linux
+- [#246](https://github.com/voideditor/void/issues/246) – `void` shell command PATH autoinstall
+- [#276](https://github.com/voideditor/void/issues/276) – [App] Web Version
+- [#348](https://github.com/voideditor/void/issues/348) – [Feature] Media Upload
+- [#373](https://github.com/voideditor/void/issues/373) – Vietnamese IME issue: Characters deleted when typing accented letters (works fine in previous beta)
+- [#383](https://github.com/voideditor/void/issues/383) – Error Error: 400 status code (no body)
+- [#402](https://github.com/voideditor/void/issues/402) – [App] Beta 1.2.1 - Ubuntu - Error launching the AppImage
+- [#434](https://github.com/voideditor/void/issues/434) – [App] Request: Soft Reload Feature for Void Editor
+- [#489](https://github.com/voideditor/void/issues/489) – Auto Codebase Summary
+- [#496](https://github.com/voideditor/void/issues/496) – Linux: Running AppImage Does not work
+- [#534](https://github.com/voideditor/void/issues/534) – [App] C# Support
+- [#536](https://github.com/voideditor/void/issues/536) – [App] Void serve-web not working
+- [#539](https://github.com/voideditor/void/issues/539) – [App] Wrong terminal in Windows when launced from WSL
+- [#540](https://github.com/voideditor/void/issues/540) – [App] Python language support not work.
+- [#546](https://github.com/voideditor/void/issues/546) – [App] The Dev Containers extension is supported only in Microsoft versions of VS Code
+- [#553](https://github.com/voideditor/void/issues/553) – [App] Void from WSL
+- [#554](https://github.com/voideditor/void/issues/554) – Cannot read chat responses with lighter theme
+- [#566](https://github.com/voideditor/void/issues/566) – [Bug]Every time the software is opened, the interface appears blank
+- [#569](https://github.com/voideditor/void/issues/569) – [Bug] Dev mode - react issue
+- [#573](https://github.com/voideditor/void/issues/573) – 希望能增加一个像trae一样快速打开历史项目的功能
+- [#578](https://github.com/voideditor/void/issues/578) – [Feature] Add terminals as AI context
+- [#589](https://github.com/voideditor/void/issues/589) – [Bug] Dev Containers extension incompatibility with Void
+- [#593](https://github.com/voideditor/void/issues/593) – VirsusTotal.com claims it contains malware
+- [#594](https://github.com/voideditor/void/issues/594) – [Bug]Opens up with blank screen
+- [#603](https://github.com/voideditor/void/issues/603) – [App] Void's Settings page => cannot Delete or Toggle very long Model Names
+- [#604](https://github.com/voideditor/void/issues/604) – [Bug] Terminal incorrectly activates base conda environment instead of target environment on startup
+- [#614](https://github.com/voideditor/void/issues/614) – why VoidSetup-x64-1.99 installing win11 require administrator privilege?
+- [#615](https://github.com/voideditor/void/issues/615) – Bug Report: Build hangs during compile-src due to missing nls.messages.json
+- [#617](https://github.com/voideditor/void/issues/617) – [Bug] Getting below error when i try to see the orbstack containers running in mac m1 with Dev containers extension.
+- [#618](https://github.com/voideditor/void/issues/618) – [Bug] TypeError: undefined is not iterable in ThemeMainService.getWindowSplash when running .\scripts\code.bat
+- [#625](https://github.com/voideditor/void/issues/625) – [Bug] Freezes with light themes
+- [#634](https://github.com/voideditor/void/issues/634) – [Bug] All debug extensions are disabled
+- [#639](https://github.com/voideditor/void/issues/639) – For VSCode-related issues (eg builds), please start the title with `[App]`. Otherwise, start it with `[Bug]` or `[Feature]`.
+- [#642](https://github.com/voideditor/void/issues/642) – For VSCode-related issues (eg builds), please start the title with `[App]`. Otherwise, start it with `[Bug]` or `[Feature]`.
+- [#646](https://github.com/voideditor/void/issues/646) – [Feature] Add rate limit slider
+- [#650](https://github.com/voideditor/void/issues/650) – [Feature] Code Signing Support for Windows Builds (SmartScreen warning mitigation)
+- [#652](https://github.com/voideditor/void/issues/652) – [App]Void runs very slowly
+- [#663](https://github.com/voideditor/void/issues/663) – Void Error: We couldn't run Apply here. This Apply block wants to run on the current file, but you might not have a file open.
+- [#665](https://github.com/voideditor/void/issues/665) – [Question] Why a full editor rather than VSCode extension?
+- [#667](https://github.com/voideditor/void/issues/667) – [Bug] The void settings tab resets the position
+- [#668](https://github.com/voideditor/void/issues/668) – [Bug] Config option "show suggestions on select" is not being saved.
+- [#674](https://github.com/voideditor/void/issues/674) – Void Error
+- [#675](https://github.com/voideditor/void/issues/675) – Installer “Void” is damaged and can’t be opened on Mac M4
+- [#678](https://github.com/voideditor/void/issues/678) – [Feature] Version of code-server
+- [#693](https://github.com/voideditor/void/issues/693) – [Bug] Void gets stuck as soon as it is started on windows11
+- [#696](https://github.com/voideditor/void/issues/696) – Black/White Screen on open project
+- [#702](https://github.com/voideditor/void/issues/702) – how to build linux version void?
+- [#703](https://github.com/voideditor/void/issues/703) – [Recommend]It is recommended to provide packaging steps and commands for Mac, Windows, and Linux systems
+- [#713](https://github.com/voideditor/void/issues/713) – [BUG] SSH connection failed
+- [#726](https://github.com/voideditor/void/issues/726) – [Feature]: Autocompile Not Working on Latest Linux Version of Void Code Editor
+- [#727](https://github.com/voideditor/void/issues/727) – Windows installation.
+- [#729](https://github.com/voideditor/void/issues/729) – [App] Lots of errors, build failing on windows
+- [#731](https://github.com/voideditor/void/issues/731) – [App] Python Extension Activation Fails: 'python.intellicode.loadLanguageServerExtension' command not found
+- [#742](https://github.com/voideditor/void/issues/742) – [Bug] it is impossible to work with a light theme, it freezes in full-screen mode
+- [#744](https://github.com/voideditor/void/issues/744) – [App] Mac App update management
+- [#745](https://github.com/voideditor/void/issues/745) – [Bug] Not detecting Docker
+- [#749](https://github.com/voideditor/void/issues/749) – [Bug] Can't be able to complete onboarding
+- [#754](https://github.com/voideditor/void/issues/754) – For VSCode-related issues (eg builds), please start the title with `[App]`. Otherwise, start it with `[Bug]` or `[Feature]`.
+- [#764](https://github.com/voideditor/void/issues/764) – Void sending Telemetry, snitching despite settings
+- [#780](https://github.com/voideditor/void/issues/780) – [Bug] Walkthroughs do not work
+- [#781](https://github.com/voideditor/void/issues/781) – [Bug] Can't enter any API Keys
+- [#785](https://github.com/voideditor/void/issues/785) – Autocomplete not working
+- [#786](https://github.com/voideditor/void/issues/786) – [Bug] Command `workbench.output.action.clearOutput` does not work in Void
+- [#789](https://github.com/voideditor/void/issues/789) – Void agent doesn't work in backend mode
+- [#794](https://github.com/voideditor/void/issues/794) – Mobile port of void editor please?? 
+- [#799](https://github.com/voideditor/void/issues/799) – Pylance can’t use when void start
+- [#800](https://github.com/voideditor/void/issues/800) – Tab completion is not work
+- [#824](https://github.com/voideditor/void/issues/824) – [Doubt] Hey there im a newbie forking void and using some hard coded models. I need help!
+- [#825](https://github.com/voideditor/void/issues/825) – [Bug] Linux OpenAI-Compatible yielding "404 (no body)" error
+- [#848](https://github.com/voideditor/void/issues/848) – [Bug] Error: Please set up at least one Chat model before moving on.
+- [#849](https://github.com/voideditor/void/issues/849) – [Help] How to add Figma MCP
+- [#899](https://github.com/voideditor/void/issues/899) – Is there a similar open source project for void? There are many problems with void, such as the MCP function is not available and the new version has not been updated for a long time.
+
+## 🗃 Meta: Feature Comparison, Structure, and Naming
+- [#487](https://github.com/voideditor/void/issues/487) – Feature Comparison
+- [#852](https://github.com/voideditor/void/issues/852) – Feature kiro specs
+- [#856](https://github.com/voideditor/void/issues/856) – Is this dead?
+
