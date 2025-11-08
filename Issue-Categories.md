@@ -17,25 +17,25 @@
 - [#907](https://github.com/voideditor/void/issues/907) – [App] I Keep Getting "McP Error -32000: Connection Closed!" What To Do?
 
 ## 🎯 Prompt, Token, and Cost Management
+- [#454](https://github.com/voideditor/void/issues/454) – [App] how to set custom model context length
 - [#485](https://github.com/voideditor/void/issues/485) – Cost tracking
+- [#591](https://github.com/voideditor/void/issues/591) – [Feature] BaseURLs like Deepseek should be customizable
 - [#610](https://github.com/voideditor/void/issues/610) – [Feature]: add counters for tokens send/recived/total/grand total
-- [#757](https://github.com/voideditor/void/issues/757) – Bug- Duration calculation in LLM metrics
 - [#820](https://github.com/voideditor/void/issues/820) – [Feature] System Prompting Needs tuning
-- [#821](https://github.com/voideditor/void/issues/821) – Model connection increases URL links.
 - [#843](https://github.com/voideditor/void/issues/843) – [Feature] Add an option for Reasoning to stay collapsed
 
 ## 🧩 Editor UX & Interaction Design
 - [#483](https://github.com/voideditor/void/issues/483) – Nicely Show Diffs (not <<<<<< ORIGINAL, etc)
-- [#592](https://github.com/voideditor/void/issues/592) – [Feature] Refactor Settings panel to a tabbed layout (match onboarding)
 - [#600](https://github.com/voideditor/void/issues/600) – [Feature] Option to Dock AI Chat Panel at the Bottom (Terminal-Style Layout)
 - [#785](https://github.com/voideditor/void/issues/785) – Autocomplete not working
 - [#826](https://github.com/voideditor/void/issues/826) – Unable to upload images
+- [#832](https://github.com/voideditor/void/issues/832) – `[App]` Intellisense problem when using void.
 - [#846](https://github.com/voideditor/void/issues/846) – Theme and icon fixes specific to void
 - [#891](https://github.com/voideditor/void/issues/891) – [Bug] AI Chat Panel ByteString Error (character value 8226)
 
 ## 🤖 Agent & Automation Features
-- [#488](https://github.com/voideditor/void/issues/488) – Agent Branching
 - [#722](https://github.com/voideditor/void/issues/722) – Feature: Advanced Task Manager Structure, Plan, and Automate Workflows
+- [#734](https://github.com/voideditor/void/issues/734) – VOID AGENTIC MODE
 - [#750](https://github.com/voideditor/void/issues/750) – [Bug] Agent read_file tool returns truncated
 - [#871](https://github.com/voideditor/void/issues/871) – [Feature} please allow models to search/scrape internet for purposes
 - [#872](https://github.com/voideditor/void/issues/872) – Void agent disabled (error when opening Void agent settings and no onboarding launched) when running IDE with "void-server" (reh-web)
@@ -43,8 +43,8 @@
 - [#877](https://github.com/voideditor/void/issues/877) – [Feature] Parallel Tool Calling + Web Search Tool + Regex Search Improvements + Image Attachment + OpenAI's Thinking Process + Tool Call Pending Animation
 
 ## ⚙️ System Config & Environment Setup
+- [#200](https://github.com/voideditor/void/issues/200) – [App] Add customizable extension marketplace link
 - [#246](https://github.com/voideditor/void/issues/246) – `void` shell command PATH autoinstall
-- [#540](https://github.com/voideditor/void/issues/540) – [App] Python language support not work.
 - [#614](https://github.com/voideditor/void/issues/614) – why VoidSetup-x64-1.99 installing win11 require administrator privilege?
 - [#701](https://github.com/voideditor/void/issues/701) – Confusion around configuring MCP in Void
 - [#702](https://github.com/voideditor/void/issues/702) – how to build linux version void?
