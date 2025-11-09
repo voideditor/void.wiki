@@ -8,8 +8,8 @@
 - [#906](https://github.com/voideditor/void/issues/906) – [Feature] LLaMa support
 
 ## 🖥 App Build & Platform Compatibility
-- [#729](https://github.com/voideditor/void/issues/729) – [App] Lots of errors, build failing on windows
 - [#837](https://github.com/voideditor/void/issues/837) – [App] Build fails with minimatch type definition errors on macOS
+- [#842](https://github.com/voideditor/void/issues/842) – [Bug] Couldn't install vscode server on remote server, install script returned non-zero exit status)
 - [#847](https://github.com/voideditor/void/issues/847) – [App] GLIBC 2.29 not found
 - [#850](https://github.com/voideditor/void/issues/850) – Build failing during 'mangler' step with 'Overlapping edit' error on Windows
 - [#882](https://github.com/voideditor/void/issues/882) – [App] Arch build error
@@ -18,10 +18,10 @@
 
 ## 🎯 Prompt, Token, and Cost Management
 - [#485](https://github.com/voideditor/void/issues/485) – Cost tracking
-- [#610](https://github.com/voideditor/void/issues/610) – [Feature]: add counters for tokens send/recived/total/grand total
 - [#757](https://github.com/voideditor/void/issues/757) – Bug- Duration calculation in LLM metrics
 - [#820](https://github.com/voideditor/void/issues/820) – [Feature] System Prompting Needs tuning
-- [#821](https://github.com/voideditor/void/issues/821) – Model connection increases URL links.
+- [#833](https://github.com/voideditor/void/issues/833) – [Bug] : Void version 1.4.4 never reads context from provided code snippets and files
+- [#834](https://github.com/voideditor/void/issues/834) – [Bug] canTurnOffReasoning doesn't work
 - [#843](https://github.com/voideditor/void/issues/843) – [Feature] Add an option for Reasoning to stay collapsed
 
 ## 🧩 Editor UX & Interaction Design
@@ -36,20 +36,20 @@
 ## 🤖 Agent & Automation Features
 - [#488](https://github.com/voideditor/void/issues/488) – Agent Branching
 - [#722](https://github.com/voideditor/void/issues/722) – Feature: Advanced Task Manager Structure, Plan, and Automate Workflows
-- [#734](https://github.com/voideditor/void/issues/734) – VOID AGENTIC MODE
 - [#750](https://github.com/voideditor/void/issues/750) – [Bug] Agent read_file tool returns truncated
+- [#871](https://github.com/voideditor/void/issues/871) – [Feature} please allow models to search/scrape internet for purposes
 - [#872](https://github.com/voideditor/void/issues/872) – Void agent disabled (error when opening Void agent settings and no onboarding launched) when running IDE with "void-server" (reh-web)
 - [#873](https://github.com/voideditor/void/issues/873) – [Feature] Give us an API hook for MCP servers to switch the session's AI model
 - [#877](https://github.com/voideditor/void/issues/877) – [Feature] Parallel Tool Calling + Web Search Tool + Regex Search Improvements + Image Attachment + OpenAI's Thinking Process + Tool Call Pending Animation
 
 ## ⚙️ System Config & Environment Setup
 - [#246](https://github.com/voideditor/void/issues/246) – `void` shell command PATH autoinstall
-- [#591](https://github.com/voideditor/void/issues/591) – [Feature] BaseURLs like Deepseek should be customizable
-- [#614](https://github.com/voideditor/void/issues/614) – why VoidSetup-x64-1.99 installing win11 require administrator privilege?
 - [#701](https://github.com/voideditor/void/issues/701) – Confusion around configuring MCP in Void
 - [#702](https://github.com/voideditor/void/issues/702) – how to build linux version void?
 - [#703](https://github.com/voideditor/void/issues/703) – [Recommend]It is recommended to provide packaging steps and commands for Mac, Windows, and Linux systems
+- [#824](https://github.com/voideditor/void/issues/824) – [Doubt] Hey there im a newbie forking void and using some hard coded models. I need help!
 - [#849](https://github.com/voideditor/void/issues/849) – [Help] How to add Figma MCP
+- [#890](https://github.com/voideditor/void/issues/890) – its have errors while calling tools, there shoude be proper path handling promt
 
 ## 🗃 Meta: Feature Comparison, Structure, and Naming
 - [#487](https://github.com/voideditor/void/issues/487) – Feature Comparison
